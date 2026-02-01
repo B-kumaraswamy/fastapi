@@ -1,0 +1,6 @@
+fastapi 
+uvicorn
+pydantic 
+authlib
+passlib[bcrypt]
+sqlalchemy
